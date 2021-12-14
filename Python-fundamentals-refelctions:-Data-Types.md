@@ -1,6 +1,3 @@
-Welcome to Jay's reflections on Python fundamentals data type activities!
-Just a note to say that I have extensive experience working with coding in many languages including c++. So most of the problems I faced is only syntax issues since I'm new to Python.
-
 # 1. Data Types:
 
 ## > What I leart:
