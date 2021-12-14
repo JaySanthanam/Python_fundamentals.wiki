@@ -10,7 +10,7 @@ Just a note to say that I have extensive experience working with coding in many 
 
 ## > Any hurdles I faced:
 > - this was the first set of worksheets I did, so was unfamiliar with language.
-> - main errors were sytax errors.
+> - main errors were syntax errors.
 > - while doing the quiz, I did not know what I imagined to be closing a function was actually calling the function (again differences in c++ and python) so I ended up getting correct answers being printed twice!
 
 ## > How did I overcome the obstacles
