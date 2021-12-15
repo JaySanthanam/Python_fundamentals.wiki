@@ -1,6 +1,6 @@
 # 1. Data Types:
 
-## > What I leart:
+## > What I learnt:
 > - Types of data that we come across in Python
 > - little bit about converting from one to next
 > - using them to do basic things from reading them, doing calculations and outputing them (mainly printing to screen)
